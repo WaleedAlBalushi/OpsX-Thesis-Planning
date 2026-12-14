@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+private-evidence/
+raw-survey-responses/
+Report.pdf
+005_Group1_202200392.pdf
+style-examples/
