@@ -7,7 +7,7 @@ One section at a time. Discuss before changing scope. No guesses. No edits to Op
 3. Ask developers narrow factual questions only where evidence is missing; request existing repository paths, version, and actual test evidence, not invented explanations or assessed prose. Record who did the work.
 4. Student verifies the answers against project evidence and separates their own contribution from others'. If unclear, record as unknown; ask follow-up if needed.
 5. Student chooses what to explain in the main report and what detail to include in appendices; confirm confidentiality and access.
-6. Student writes their own material according to university rules. Do not use AI-generated assessment content. Any further AI assistance requires explicit permission.
+6. Prepare the section in accordance with current university assessment rules and supervisor guidance, as recorded in 01-assessment-rules.md.
 7. Student checks criteria, deductions, source citations, word count, and technical consistency before marking the section complete.
 8. Update tracker and evidence register; move to the next section.
 
