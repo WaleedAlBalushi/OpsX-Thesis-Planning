@@ -37,6 +37,10 @@ Before each section: record rubric IDs and highest-band conditions, scope, autho
 
 Retain the five appendix categories in the approved template. The formal instructions specify a 10,000-word maximum excluding appendices; confirm any newer Moodle instruction, and do not assume other exclusions. Appendices support marking within the relevant criteria. Avoid dumping irrelevant source files; require readable, referenced, versioned evidence. Anonymize survey evidence and distinguish informal feedback from task-based testing. Do not fabricate results, references, deployment claims, or stakeholder acceptance.
 
+## Repository-local rubric auditor
+
+Read [the adapted examiner protocol](rubric-auditor/SKILL.md) before each permitted review (manual checklist otherwise). Use [the section-review ledger](rubric-auditor/SECTION-REVIEW.md) for every section and [the score calculator](rubric-auditor/score.py) to check complete linear ledgers; [the synthetic fixture](rubric-auditor/synthetic-ledger.json) is not a real thesis assessment.
+
 ## Auditor readiness (synthetic only)
 
 - Strict mode, permission gate, independent examiners, adversarial challenge and chief moderation.
