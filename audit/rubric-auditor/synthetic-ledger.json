@@ -1,0 +1,44 @@
+{
+  "expected_ids": [
+    "C1",
+    "C2"
+  ],
+  "expected_maximum": 100,
+  "criteria": [
+    {
+      "id": "C1",
+      "name": "Synthetic technical design",
+      "raw_max": 5,
+      "base_raw": 5,
+      "weight": 12,
+      "deductions": [
+        {
+          "id": "D1",
+          "amount": 0.5,
+          "reason": "Diagram legend absent",
+          "evidence": "Synthetic fixture p.1",
+          "rule": "Synthetic explicit rule"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "Synthetic evidence",
+      "raw_max": 5,
+      "base_raw": 3,
+      "weight": 8,
+      "deductions": []
+    }
+  ],
+  "overall_deductions": [
+    {
+      "id": "D2",
+      "amount": 5,
+      "unit": "weighted_points",
+      "reason": "Synthetic declaration absent",
+      "evidence": "Synthetic fixture p.2",
+      "rule": "Synthetic explicit rule"
+    }
+  ],
+  "notes": "Artificial example solely for calculator verification; no real project is assessed."
+}
