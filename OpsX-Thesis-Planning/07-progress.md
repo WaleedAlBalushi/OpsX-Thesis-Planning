@@ -1,32 +1,33 @@
 # Progress tracker
 
-**Last updated: 17 December 2026 (Bahrain).**
+**Last updated: 18 December 2026 (Bahrain).**
 
 ## Resume here
 
-- **Last drafting milestone:** Section 3.3.11 — Reporting and User Interface Implementation.
-- **Next:** Section 3.4.1 — Testing Strategy and Test Plan.
-- **Next action:** obtain the developer's testing evidence response (request below), then work through Section 3.4 in order.
-- **Figure numbering:** the latest planned figure is Figure 45 (report preview). Start at 46 only after confirming that all preceding figures are in the Word document and correctly numbered.
-- **Drafting progress:** the sections covering 55 of 100 weighted marks have been drafted, with Section 1.4 deferred; this is not a grade or a measurement of independently completed academic work.
+- **Phase:** final workplace-report revision using the supplied marking workbook and assessment description as a quality benchmark.
+- **Last revised section:** 1. Introduction (1.1–1.4). Objective acceptance measures have been reviewed against the technical source and marking criteria; the revised text is ready for the owner to insert.
+- **Next:** 2. Background Work. Verify related theory, technology alternatives and market-comparison sources.
+- **Figure numbering:** recheck against the latest report export rather than older planned figure numbers.
+- **Branch policy:** planning updates go directly to `main`; no new working branches. PR #1 is already merged into `main` and its branch has no unmerged commits.
+- **Final checks:** owner must verify the final wording, Word layout, references, cross-chapter consistency and actual evidence before any completion claim.
 
-This tracker records workplace report drafting and evidence collection against the university's structure. The current Word document has not been independently reviewed. The assessment guide's restriction on generative AI remains in force for any assessed thesis; permission is unresolved. See [assessment rules](01-assessment-rules.md). Do not treat drafts as approved academic work.
+This tracker covers the authorized workplace-report revision, not an assessed university thesis. Academic assessment restrictions remain unchanged for any academic submission. See [assessment rules](01-assessment-rules.md). Keep private report files, personal details, detailed assessment records, and confidential technical evidence outside this public repository.
 
 ## Overall status
 
 | Area | Marks | Drafting status | Next check |
 |---|---:|---|---|
 | Assessment rules | — | Reviewed | Confirm permitted assistance and current submission rules |
-| Introductory contents | 5 | Deferred | Abstract after results; confirm applicable cover, declarations and acknowledgements |
+| Introductory contents | 5 | Drafted; review pending | Confirm applicable cover, copyright notice/waiver, declaration and acknowledgements |
 | Listings | 5 | Deferred | Generate automatic contents, figures, tables and abbreviations |
-| 1 Introduction | 5 | Drafted, except 1.4 | Complete description of report at end; verify objectives |
-| 2 Background Work | 20 | Drafted | Check theory, technology choices, related work, market research and citations |
+| 1 Introduction | 5 | Revised; text-level rubric check complete | Insert approved revision, align Chapter 4 and verify final layout |
+| 2 Background Work | 20 | NEXT — revision | Check theory, technology choices, related work, market research and citations |
 | 3.1 Requirements Engineering | 10 | Drafted | Verify elicitation evidence, original/final requirements and Appendix 8.1 |
 | 3.2 Solution Design | 10 | Drafted | Verify diagram versions and links; Appendix 8.2 |
 | 3.3 Implementation | 10 | Drafted | Confirm figures and code excerpts in Word; Appendix 8.3 |
-| 3.4 Testing & User Documentation | 10 | NEXT | Obtain test evidence and distinguish actual, simulated and planned tests |
-| 4 Discussion & Conclusion | 20 | Pending | Review results, objectives, limitations and personal reflections |
-| References | 5 | Pending | Consolidate and personally verify APA references |
+| 3.4 Testing & User Documentation | 10 | Drafted; revision pending | Obtain case-level test evidence and distinguish actual, simulated and planned tests |
+| 4 Discussion & Conclusion | 20 | Drafted; revision pending | Align objectives, review results, limitations and personal reflections |
+| References | 5 | Missing from reviewed export | Consolidate and verify APA references |
 
 Drafted = content prepared in the conversation; not proof of insertion, accuracy, assessment compliance, acceptance or final completion.
 
@@ -56,7 +57,7 @@ Latest evidence placements (confirm actual inclusion and readability in Word):
 | 44 | Report creation/signing, `server/src/assurance/report-documents.controller.ts`, lines 89–101 |
 | 45 | Report preview and export options |
 
-## Remaining work in order
+## Earlier drafting checklist (now used for verification and revision)
 
 ### 3.4 Testing and User Documentation
 
@@ -98,7 +99,8 @@ Use actual test outcomes and the author's own experience. Distinguish original m
 
 ### Final preparation and review
 
-- [ ] Complete 1.4, abstract (max 300 words), applicable introductory material and acknowledgements.
+- [x] Prepare revised introduction including 1.4 (owner insertion and final layout pending).
+- [ ] Verify abstract (max 300 words), applicable introductory material and acknowledgements.
 - [ ] Verify APA references, hyperlinks, automatic table of contents, list of figures/tables and abbreviations.
 - [ ] Cross-check the [marking checklist](03-marking-checklist.md) and original workbook. Verify each requirement is represented in design, implementation and testing.
 - [ ] Review Word document for word count (planning limit 10,000, subject to official confirmation), clarity, original authorship, technical accuracy, figure numbering, privacy and unnecessary repetition.
@@ -113,6 +115,14 @@ Use actual test outcomes and the author's own experience. Distinguish original m
 - Routine backups and schedules may run without another approver; inclusion of secrets requires SOC lead/admin with password; downtime backups are skipped. Full environment migration has not been validated. Report masking needs manual review; a signed document does not prove that its findings are correct.
 - Figure 39 only proves the successful draft workflow path; warning outputs were skipped. Figure 41 shows audit records of both failed and successful AWS calls, not proof that all attempted changes worked.
 - No fabricated survey responses, interviews, stakeholder acceptance, test cases presented as executed, or claims of full marks. Raw evidence remains subject to verification. Keep customer identities, account details, credentials and recovery keys out of the planning repository.
+
+## Final revision register
+
+| Date | Area | Criterion | Text-level review | Outstanding verification |
+|---|---|---|---|---|
+| 18 December 2026 | 1.1–1.4 Introduction | C03 / workbook row 13 (5 marks) | All five content elements addressed: problem/rationale, approach, measurable technical and general objectives, solution-to-objectives relationship, report overview. Highest-band target met at draft-text level (provisional 5/5, not an awarded mark). | Owner insertion, exact objective alignment in Chapter 4, actual test-status traceability and final Word formatting. |
+
+**C03 revision notes:** The original six objective themes are retained. Their completion/evaluation criteria are made observable and time-bound to the laboratory prototype. The general evaluation objective covers correctness and perceived operational usefulness. Acceptance criteria are not proof of achieved results or newly discovered original commitments. The introductory result summary is limited to documented release results. Real-environment, notification-delivery and recovery validation limits remain explicit; do not claim production readiness. Check the technical source and the supplied rubric again before each subsequent revision.
 
 ## Previous milestones
 
