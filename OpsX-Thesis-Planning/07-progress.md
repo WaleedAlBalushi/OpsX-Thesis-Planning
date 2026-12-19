@@ -33,16 +33,16 @@ Developer follow-up: refresh the local evidence package and saved outputs; corre
 | Area | Marks | Drafting status | Next check |
 |---|---:|---|---|
 | Assessment rules | — | Reviewed | Confirm permitted assistance and current submission rules |
-| Introductory contents | 5 | Drafted; review pending | Confirm applicable cover, copyright notice/waiver, declaration and acknowledgements |
-| Listings | 5 | Deferred | Generate automatic contents, figures, tables and abbreviations |
-| 1 Introduction | 5 | Revised; text-level rubric check complete | Insert approved revision, align Chapter 4 and verify final layout |
-| 2 Background Work | 20 | NEXT — revision | Check theory, technology choices, related work, market research and citations |
-| 3.1 Requirements Engineering | 10 | Drafted | Verify elicitation evidence, original/final requirements and Appendix 8.1 |
-| 3.2 Solution Design | 10 | Drafted | Verify diagram versions and links; Appendix 8.2 |
-| 3.3 Implementation | 10 | Drafted | Confirm figures and code excerpts in Word; Appendix 8.3 |
-| 3.4 Testing & User Documentation | 10 | Drafted; revision pending | Obtain case-level test evidence and distinguish actual, simulated and planned tests |
-| 4 Discussion & Conclusion | 20 | Drafted; revision pending | Align objectives, review results, limitations and personal reflections |
-| References | 5 | Missing from reviewed export | Consolidate and verify APA references |
+| Introductory contents | 5 | Prepared per owner's report | Verify final documents and applicable declarations |
+| Listings | 5 | Owner reports completed | Verify automatic indexes, updated figure/table captions and abbreviation coverage |
+| 1 Introduction | 5 | Prepared | Verify objectives against evaluation and final text |
+| 2 Background Work | 20 | Prepared | Verify cited comparative claims and references |
+| 3.1 Requirements Engineering | 10 | Prepared; Appendix 1 pending | Obtain primary elicitation/approval evidence and verify traceability |
+| 3.2 Solution Design | 10 | Prepared; Appendix 2 pending | Verify diagrams, design decisions and requirements coverage |
+| 3.3 Implementation | 10 | Prepared; Appendix 3 pending | Verify source paths, version references and personal contributions |
+| 3.4 Testing & User Documentation | 10 | Prepared; Appendices 4–5 pending | Obtain case-level evidence, distinct test contexts, two manuals |
+| 4 Discussion & Conclusion | 20 | Prepared | Verify objectives, claims and limitations against evidence |
+| References | 5 | Prepared | Check completeness and APA formatting |
 
 Drafted = content prepared in the conversation; not proof of insertion, accuracy, assessment compliance, acceptance or final completion.
 
@@ -72,7 +72,7 @@ Latest evidence placements (confirm actual inclusion and readability in Word):
 | 44 | Report creation/signing, `server/src/assurance/report-documents.controller.ts`, lines 89–101 |
 | 45 | Report preview and export options |
 
-## Earlier drafting checklist (now used for verification and revision)
+## Earlier drafting checklist (historical; now used for verification and revision)
 
 ### 3.4 Testing and User Documentation
 
