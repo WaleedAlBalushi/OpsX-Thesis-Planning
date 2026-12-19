@@ -1,17 +1,32 @@
 # Progress tracker
 
-**Last updated: 18 December 2026 (Bahrain).**
+**Last updated: 19 December 2026 (Bahrain).**
 
 ## Resume here
 
-- **Phase:** final workplace-report revision using the supplied marking workbook and assessment description as a quality benchmark.
-- **Last revised section:** 1. Introduction (1.1–1.4). Objective acceptance measures have been reviewed against the technical source and marking criteria; the revised text is ready for the owner to insert.
-- **Next:** 2. Background Work. Verify related theory, technology alternatives and market-comparison sources.
+- **Phase:** supporting appendices for the workplace report; main report prepared and owner reports listings completed.
+- **Last reported milestone:** main Chapters 1–4, references, and front matter/listings prepared; the owner confirmed the table of contents, figures and tables. The final Word file and all cross-references have not yet been independently verified.
+- **Next:** appendices opening page, then complete each numbered appendix in full. First obtain the original proposal/approval and requirements-elicitation evidence from the owner. See [appendix master plan](06-visuals-and-appendices.md).
 - **Figure numbering:** recheck against the latest report export rather than older planned figure numbers.
 - **Branch policy:** planning updates go directly to `main`; no new working branches. PR #1 is already merged into `main` and its branch has no unmerged commits.
 - **Final checks:** owner must verify the final wording, Word layout, references, cross-chapter consistency and actual evidence before any completion claim.
 
 This tracker covers the authorized workplace-report revision, not an assessed university thesis. Academic assessment restrictions remain unchanged for any academic submission. See [assessment rules](01-assessment-rules.md). Keep private report files, personal details, detailed assessment records, and confidential technical evidence outside this public repository.
+
+## Appendix readiness (19 December 2026)
+
+Developer supplied a review at source commit `a16ffe5`; statements below are developer-reported, not independently rerun. Prior evidence package covered `8311087`. Keep release 3.2.0 test records separate from the newer snapshot.
+
+| Evidence package | Status | Next action |
+|---|---|---|
+| Opening page | Pending owner insertion | Use completed five-appendix structure. |
+| Appendix 1 — Requirements and stakeholder evidence | Awaiting primary evidence | Obtain original proposal, signed approval, recorded meeting findings and authorized reflection extracts; align FR/NFR IDs with final report. |
+| Appendix 2 — Architecture and design | Inventory supplied | Verify diagrams, security/threat model and ADR history; identify superseded decisions without rewriting historical records. |
+| Appendix 3 — Implementation | Inventory supplied | Pin code references; verify selected excerpts, personal contributions and reproducible configurations. |
+| Appendix 4 — Testing and evaluation | Critical evidence gaps | Keep developer-reported post-release unit tests (917 server, 132 web) separate from release tests. Case-level lab results remain unfilled; no measured detection accuracy, false-alarm rate or formal SOC acceptance. Use only actual, dated results. |
+| Appendix 5 — Documentation | Guides exist; manual assembly pending | Prepare two manuals (installation/administration and SOC engineer/user), confirm required scope and verify steps; do not represent a fresh host installation or full recovery as proven unless evidenced. |
+
+Developer follow-up: refresh the local evidence package and saved outputs; correct outdated documentation counts and clarify ADR statuses/amendments with owner approval. These are pending actions, not completed fixes. Never publish private proposal/approval extracts, raw survey responses, credentials, customer identifiers or unapproved internal material in this public planning repo.
 
 ## Overall status
 
@@ -91,11 +106,13 @@ Use actual test outcomes and the author's own experience. Distinguish original m
 
 ### Appendices
 
-- [ ] 8.1 Requirements elicitation: proposal, signed mentor acceptance, recorded SOC engineering findings and relevant reflections. Keep confidential records local; obtain permission before disclosure.
-- [ ] 8.2 Detailed design: master architecture (`docs/diagrams/architecture/opsx-master-architecture.svg`), full ERDs, supporting workflows and diagrams. Cross-reference selected diagrams already in the main text.
-- [ ] 8.3 Implementation: supporting source excerpts, configuration and deployment evidence, code paths and version references.
-- [ ] 8.4 Testing: detailed test cases, requirements mapping, actual results and logs, with references to existing main-body figures.
-- [ ] 8.5 Documentation: installation manual and user manual.
+- [ ] Appendix 1 — Requirements and stakeholder evidence.
+- [ ] Appendix 2 — Complete architecture and design.
+- [ ] Appendix 3 — Technical implementation evidence.
+- [ ] Appendix 4 — Testing and evaluation evidence.
+- [ ] Appendix 5 — Installation and user manuals.
+
+Use the grouped subsections in the appendix master plan. Numbering follows the owner's report (Appendices 1–5), not the legacy template label 8.1–8.5; confirm any mandatory template numbering before academic submission.
 
 ### Final preparation and review
 
