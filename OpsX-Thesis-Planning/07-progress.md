@@ -15,18 +15,18 @@ This tracker covers the authorized workplace-report revision, not an assessed un
 
 ## Appendix readiness (19 December 2026)
 
-Developer supplied a review at source commit `a16ffe5`; statements below are developer-reported, not independently rerun. Prior evidence package covered `8311087`. Keep release 3.2.0 test records separate from the newer snapshot.
+Developer refreshed the local evidence package to documentation commit `ee5a0b8` (same application code as tested commit `a16ffe5`); prior edition `8311087` retained as history. The 19 December results were cross-checked against the repository's testing documentation, not independently rerun here. Keep v3.2.0 release results separate from this post-release snapshot.
 
 | Evidence package | Status | Next action |
 |---|---|---|
 | Opening page | Pending owner insertion | Use completed five-appendix structure. |
 | Appendix 1 — Requirements and stakeholder evidence | Awaiting primary evidence | Obtain original proposal, signed approval, recorded meeting findings and authorized reflection extracts; align FR/NFR IDs with final report. |
-| Appendix 2 — Architecture and design | Inventory supplied | Verify diagrams, security/threat model and ADR history; identify superseded decisions without rewriting historical records. |
+| Appendix 2 — Architecture and design | Updated inventory supplied | Verify diagrams, security/threat model and corrected ADR history; implemented status is not historical approval. |
 | Appendix 3 — Implementation | Inventory supplied | Pin code references; verify selected excerpts, personal contributions and reproducible configurations. |
-| Appendix 4 — Testing and evaluation | Critical evidence gaps | Keep developer-reported post-release unit tests (917 server, 132 web) separate from release tests. Case-level lab results remain unfilled; no measured detection accuracy, false-alarm rate or formal SOC acceptance. Use only actual, dated results. |
+| Appendix 4 — Testing and evaluation | Automated rerun recorded; real-environment gaps remain | 19 Dec recorded: 917 server, 132 web, 414 smoke, 68 AWS stand-in, 117 recovery, 49 + 10 diagnostics, 29 Splunk wrapper, 105 config reader and 64 file reader tests passed. Type/docs checks clean. Dependency audit identified an unresolved finding; do not claim zero vulnerabilities in latest snapshot. Lab results still empty; no measured detection accuracy, false-alarm rate or formal SOC acceptance. |
 | Appendix 5 — Documentation | Guides exist; manual assembly pending | Prepare two manuals (installation/administration and SOC engineer/user), confirm required scope and verify steps; do not represent a fresh host installation or full recovery as proven unless evidenced. |
 
-Developer follow-up: refresh the local evidence package and saved outputs; correct outdated documentation counts and clarify ADR statuses/amendments with owner approval. These are pending actions, not completed fixes. Never publish private proposal/approval extracts, raw survey responses, credentials, customer identifiers or unapproved internal material in this public planning repo.
+Developer reports all six documentation fixes completed and pushed to `main` at `ee5a0b8`; evidence package and dated outputs refreshed locally, original edition preserved. Owner has chosen to retain the dependency version for the report baseline; remediation and subsequent retesting remain open. Keep sensitive technical specifics and raw evidence in authorized private storage. Never publish private proposal/approval extracts, raw survey responses, credentials, customer identifiers or unapproved internal material in this public planning repo.
 
 ## Overall status
 
